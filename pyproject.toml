@@ -50,7 +50,7 @@ version = "0.0.0"
 autoflake = "^2.4.0"
 black = "^26.10.1"
 isort = "^9.0.2"
-mypy = "^1.18.2"
+mypy = "^2.4.1"
 types-requests = "^2.33.0.20261030"
 types-psutil = "^7.2.2.20261122"
 
